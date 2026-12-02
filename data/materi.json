@@ -1,0 +1,240 @@
+{
+  "Matematika:SD": [
+    "Operasi hitung bilangan",
+    "Pecahan dan desimal",
+    "Bangun datar dan keliling",
+    "Satuan panjang, berat, dan waktu",
+    "Soal cerita"
+  ],
+  "Matematika:SMP": [
+    "Bilangan bulat dan pecahan",
+    "Aljabar dasar",
+    "Persamaan linear",
+    "Teorema Pythagoras",
+    "Statistika dasar"
+  ],
+  "Bahasa Indonesia": [
+    "Membaca pemahaman",
+    "Kata baku dan imbuhan",
+    "Jenis kalimat",
+    "Menulis paragraf",
+    "Puisi dan dongeng"
+  ],
+  "IPA": [
+    "Makhluk hidup dan lingkungan",
+    "Tubuh manusia",
+    "Benda dan wujudnya",
+    "Energi dan perubahannya",
+    "Tata surya"
+  ],
+  "Bahasa Inggris": [
+    "Greetings and introduction",
+    "Numbers and colors",
+    "Simple present tense",
+    "Daily vocabulary",
+    "Simple conversation"
+  ],
+  "IPA Terpadu": [
+    "Klasifikasi makhluk hidup",
+    "Zat dan perubahannya",
+    "Gerak dan gaya",
+    "Sistem organ manusia",
+    "Bumi dan antariksa"
+  ],
+  "IPS": [
+    "Keragaman sosial budaya",
+    "Sejarah kemerdekaan",
+    "Peta dan letak geografis",
+    "Kegiatan ekonomi",
+    "Interaksi sosial"
+  ],
+  "Informatika": [
+    "Berpikir komputasional",
+    "Algoritma dasar",
+    "Jaringan dan internet",
+    "Keamanan digital",
+    "Dasar pemrograman visual"
+  ],
+  "Fisika": [
+    "Kinematika gerak lurus",
+    "Hukum Newton",
+    "Usaha dan energi",
+    "Gelombang dan bunyi",
+    "Listrik dinamis"
+  ],
+  "Kimia": [
+    "Struktur atom",
+    "Tabel periodik",
+    "Ikatan kimia",
+    "Stoikiometri",
+    "Asam dan basa"
+  ],
+  "Biologi": [
+    "Sel dan jaringan",
+    "Genetika dasar",
+    "Evolusi",
+    "Ekosistem",
+    "Sistem pencernaan dan peredaran darah"
+  ],
+  "Ekonomi": [
+    "Kelangkaan dan kebutuhan",
+    "Permintaan dan penawaran",
+    "Pasar dan harga",
+    "Uang dan perbankan",
+    "Akuntansi dasar"
+  ],
+  "Dasar Coding": [
+    "Apa itu algoritma",
+    "HTML dan CSS dasar",
+    "Variabel dan tipe data",
+    "Percabangan dan perulangan",
+    "Membuat proyek kecil"
+  ],
+  "Public Speaking": [
+    "Mengatasi gugup",
+    "Struktur pidato",
+    "Intonasi dan bahasa tubuh",
+    "Menyusun slide",
+    "Latihan presentasi"
+  ],
+  "Desain Grafis": [
+    "Prinsip tata letak",
+    "Warna dan tipografi",
+    "Membuat poster",
+    "Logo sederhana",
+    "Ekspor dan berbagi desain"
+  ],
+  "Dasar Desain Visual": [
+    "Unsur dan prinsip desain",
+    "Komposisi dan layout",
+    "Keseimbangan dan kontras",
+    "Prinsip Gestalt",
+    "Analisis karya desain"
+  ],
+  "Tipografi": [
+    "Anatomi huruf",
+    "Serif dan sans serif",
+    "Hierarki teks",
+    "Memadukan font",
+    "Kerning dan leading"
+  ],
+  "Teori Warna": [
+    "Roda warna",
+    "RGB dan CMYK",
+    "Skema warna harmonis",
+    "Psikologi warna",
+    "Palet untuk brand"
+  ],
+  "Ilustrasi Vektor": [
+    "Alat pen dan bentuk",
+    "Path dan anchor point",
+    "Gradien dan warna",
+    "Ilustrasi karakter sederhana",
+    "Ekspor SVG"
+  ],
+  "Fotografi": [
+    "Segitiga eksposur",
+    "Komposisi foto",
+    "Pencahayaan",
+    "Pengeditan dasar",
+    "Foto produk"
+  ],
+  "Branding dan Logo": [
+    "Identitas merek",
+    "Riset dan moodboard",
+    "Sketsa logo",
+    "Panduan penggunaan logo",
+    "Desain kemasan"
+  ],
+  "Dasar Pemrograman": [
+    "Algoritma dan flowchart",
+    "Variabel dan tipe data",
+    "Percabangan",
+    "Perulangan",
+    "Fungsi"
+  ],
+  "Pemrograman Web": [
+    "HTML semantik",
+    "CSS dan layout responsif",
+    "JavaScript dasar",
+    "Manipulasi DOM",
+    "Deploy website"
+  ],
+  "Basis Data": [
+    "Konsep tabel dan relasi",
+    "Perintah SQL dasar",
+    "Primary key dan foreign key",
+    "Normalisasi",
+    "JOIN antar tabel"
+  ],
+  "Pemrograman Berorientasi Objek": [
+    "Class dan objek",
+    "Enkapsulasi",
+    "Pewarisan",
+    "Polimorfisme",
+    "Proyek mini OOP"
+  ],
+  "Pengembangan Gim": [
+    "Game loop",
+    "Sprite dan animasi",
+    "Kontrol dan input",
+    "Tabrakan dan fisika",
+    "Mengekspor gim"
+  ],
+  "Pemrograman Mobile": [
+    "Dasar antarmuka mobile",
+    "Layout dan navigasi",
+    "Mengambil data dari API",
+    "Penyimpanan lokal",
+    "Menerbitkan aplikasi"
+  ],
+  "Prinsip Animasi": [
+    "12 prinsip animasi",
+    "Squash and stretch",
+    "Timing dan spacing",
+    "Anticipation",
+    "Follow through"
+  ],
+  "Gambar dan Sketsa": [
+    "Bentuk dasar",
+    "Proporsi tubuh",
+    "Gesture drawing",
+    "Ekspresi wajah",
+    "Perspektif"
+  ],
+  "Storyboard": [
+    "Ide dan naskah",
+    "Sudut kamera",
+    "Thumbnail adegan",
+    "Alur cerita",
+    "Animatic"
+  ],
+  "Animasi 2D": [
+    "Frame by frame",
+    "Keyframe dan tweening",
+    "Siklus jalan",
+    "Lip sync dasar",
+    "Rendering dan ekspor"
+  ],
+  "Modeling 3D": [
+    "Antarmuka Blender",
+    "Modeling low poly",
+    "Texturing",
+    "Rigging dasar",
+    "Rendering"
+  ],
+  "Editing dan Motion Graphic": [
+    "Memotong dan menyusun klip",
+    "Transisi",
+    "Teks bergerak",
+    "Sinkron audio",
+    "Ekspor video"
+  ],
+  "Literasi Digital": [
+    "Mengenali hoaks",
+    "Etika bermedia sosial",
+    "Menjaga data pribadi",
+    "Mencari informasi dengan benar",
+    "Hak cipta dasar"
+  ]
+}

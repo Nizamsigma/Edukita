@@ -1,0 +1,658 @@
+{
+  "Matematika": [
+    {
+      "tanya": "Hasil dari 12 × 8 adalah…",
+      "pilihan": [
+        "86",
+        "96",
+        "106"
+      ],
+      "jawaban": 1,
+      "penjelasan": "12 × 8 = 96."
+    },
+    {
+      "tanya": "Hasil dari 3/4 + 1/4 adalah…",
+      "pilihan": [
+        "1",
+        "4/8",
+        "3/8"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penyebutnya sama, jadi 3/4 + 1/4 = 4/4 = 1."
+    },
+    {
+      "tanya": "Keliling persegi dengan sisi 9 cm adalah…",
+      "pilihan": [
+        "18 cm",
+        "36 cm",
+        "81 cm"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Keliling = 4 × 9 = 36 cm. Angka 81 adalah luasnya."
+    },
+    {
+      "tanya": "Nilai dari 2³ adalah…",
+      "pilihan": [
+        "6",
+        "8",
+        "9"
+      ],
+      "jawaban": 1,
+      "penjelasan": "2³ = 2 × 2 × 2 = 8."
+    },
+    {
+      "tanya": "25% dari 200 adalah…",
+      "pilihan": [
+        "25",
+        "50",
+        "75"
+      ],
+      "jawaban": 1,
+      "penjelasan": "25% sama dengan seperempat, dan ¼ × 200 = 50."
+    },
+    {
+      "tanya": "Luas segitiga dengan alas 10 cm dan tinggi 6 cm adalah…",
+      "pilihan": [
+        "60 cm²",
+        "30 cm²",
+        "16 cm²"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Luas = ½ × 10 × 6 = 30 cm²."
+    },
+    {
+      "tanya": "Akar kuadrat dari 144 adalah…",
+      "pilihan": [
+        "10",
+        "12",
+        "14"
+      ],
+      "jawaban": 1,
+      "penjelasan": "12 × 12 = 144."
+    },
+    {
+      "tanya": "Hasil dari −5 + 8 adalah…",
+      "pilihan": [
+        "3",
+        "−3",
+        "13"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dari −5, naik 8 langkah menjadi 3."
+    }
+  ],
+  "IPA": [
+    {
+      "tanya": "Planet yang paling dekat dengan Matahari adalah…",
+      "pilihan": [
+        "Venus",
+        "Bumi",
+        "Merkurius"
+      ],
+      "jawaban": 2,
+      "penjelasan": "Merkurius berada paling dekat dengan Matahari."
+    },
+    {
+      "tanya": "Proses tumbuhan membuat makanan dengan bantuan cahaya disebut…",
+      "pilihan": [
+        "Respirasi",
+        "Fotosintesis",
+        "Transpirasi"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Fotosintesis memakai cahaya, air, dan CO₂ untuk menghasilkan glukosa dan oksigen."
+    },
+    {
+      "tanya": "Rumus kimia air adalah…",
+      "pilihan": [
+        "CO₂",
+        "H₂O",
+        "O₂"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Satu molekul air terdiri dari dua atom hidrogen dan satu atom oksigen."
+    },
+    {
+      "tanya": "Gas yang dibutuhkan tubuh untuk bernapas adalah…",
+      "pilihan": [
+        "Oksigen",
+        "Nitrogen",
+        "Karbon dioksida"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tubuh memakai oksigen untuk menghasilkan energi dalam sel."
+    },
+    {
+      "tanya": "Organ yang memompa darah ke seluruh tubuh adalah…",
+      "pilihan": [
+        "Paru-paru",
+        "Jantung",
+        "Ginjal"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Jantung berdenyut memompa darah lewat pembuluh darah."
+    },
+    {
+      "tanya": "Satuan gaya dalam SI adalah…",
+      "pilihan": [
+        "Joule",
+        "Newton",
+        "Watt"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Gaya diukur dalam newton (N). Joule untuk energi, watt untuk daya."
+    },
+    {
+      "tanya": "Perubahan wujud dari padat menjadi cair disebut…",
+      "pilihan": [
+        "Menguap",
+        "Mencair",
+        "Membeku"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Es yang meleleh menjadi air adalah contoh mencair."
+    },
+    {
+      "tanya": "Lapisan atmosfer tempat terjadinya cuaca adalah…",
+      "pilihan": [
+        "Troposfer",
+        "Stratosfer",
+        "Mesosfer"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Awan, hujan, dan angin terjadi di troposfer, lapisan paling bawah."
+    }
+  ],
+  "Bahasa": [
+    {
+      "tanya": "Antonim dari kata “rajin” adalah…",
+      "pilihan": [
+        "Tekun",
+        "Malas",
+        "Giat"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Antonim berarti lawan kata. Lawan rajin adalah malas."
+    },
+    {
+      "tanya": "Penulisan kata baku yang benar adalah…",
+      "pilihan": [
+        "Apotek",
+        "Apotik",
+        "Apoteg"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menurut KBBI, bentuk bakunya adalah apotek."
+    },
+    {
+      "tanya": "Sinonim dari kata “pandai” adalah…",
+      "pilihan": [
+        "Bodoh",
+        "Cerdas",
+        "Lambat"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Sinonim berarti persamaan kata, dan pandai sama artinya dengan cerdas."
+    },
+    {
+      "tanya": "Past tense dari “go” adalah…",
+      "pilihan": [
+        "Goed",
+        "Went",
+        "Gone"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Went adalah simple past. Gone adalah past participle."
+    },
+    {
+      "tanya": "She ___ a book every day.",
+      "pilihan": [
+        "read",
+        "reads",
+        "reading"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Subjek she (orang ketiga tunggal) memakai verb berakhiran -s pada simple present."
+    },
+    {
+      "tanya": "Kata “tulis” diberi awalan me- menjadi…",
+      "pilihan": [
+        "Menulis",
+        "Mentulis",
+        "Memtulis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Awalan me- berubah menjadi men- sebelum huruf t, dan huruf t luluh: menulis."
+    },
+    {
+      "tanya": "Kata “berlari” termasuk jenis kata…",
+      "pilihan": [
+        "Kata kerja",
+        "Kata benda",
+        "Kata sifat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Berlari menyatakan perbuatan, jadi termasuk kata kerja."
+    },
+    {
+      "tanya": "Bentuk jamak dari “child” adalah…",
+      "pilihan": [
+        "Childs",
+        "Children",
+        "Childrens"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Child memakai bentuk jamak tidak beraturan: children."
+    }
+  ],
+  "IPS": [
+    {
+      "tanya": "Proklamasi kemerdekaan Indonesia dibacakan pada…",
+      "pilihan": [
+        "17 Agustus 1945",
+        "17 Agustus 1950",
+        "1 Juni 1945"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Soekarno dan Hatta memproklamasikan kemerdekaan pada 17 Agustus 1945."
+    },
+    {
+      "tanya": "Ibu kota provinsi Jawa Barat adalah…",
+      "pilihan": [
+        "Bandung",
+        "Bogor",
+        "Cirebon"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bandung adalah ibu kota Provinsi Jawa Barat."
+    },
+    {
+      "tanya": "Mata uang negara Jepang adalah…",
+      "pilihan": [
+        "Won",
+        "Yen",
+        "Yuan"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Jepang memakai yen. Won untuk Korea, yuan untuk Tiongkok."
+    },
+    {
+      "tanya": "Garis khayal yang membagi bumi menjadi belahan utara dan selatan adalah…",
+      "pilihan": [
+        "Khatulistiwa",
+        "Meridian",
+        "Garis tanggal"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Garis khatulistiwa atau ekuator berada di lintang 0°."
+    },
+    {
+      "tanya": "Sumpah Pemuda diikrarkan pada tahun…",
+      "pilihan": [
+        "1908",
+        "1928",
+        "1945"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Sumpah Pemuda diikrarkan pada 28 Oktober 1928."
+    },
+    {
+      "tanya": "Benua terluas di dunia adalah…",
+      "pilihan": [
+        "Afrika",
+        "Asia",
+        "Eropa"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Asia adalah benua terluas sekaligus berpenduduk terbanyak."
+    },
+    {
+      "tanya": "Orang yang memakai barang atau jasa disebut…",
+      "pilihan": [
+        "Produsen",
+        "Konsumen",
+        "Distributor"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Produsen membuat barang, konsumen memakainya."
+    },
+    {
+      "tanya": "Pidato tentang dasar negara pada 1 Juni 1945 disampaikan oleh…",
+      "pilihan": [
+        "Soekarno",
+        "Moh. Hatta",
+        "Ki Hajar Dewantara"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pada 1 Juni 1945 Soekarno menyampaikan gagasan lima dasar negara."
+    }
+  ],
+  "Umum": [
+    {
+      "tanya": "HTML adalah singkatan dari…",
+      "pilihan": [
+        "HyperText Markup Language",
+        "High Text Machine Language",
+        "Home Tool Markup Language"
+      ],
+      "jawaban": 0,
+      "penjelasan": "HTML adalah bahasa penanda untuk menyusun struktur halaman web."
+    },
+    {
+      "tanya": "Bahasa yang dipakai untuk mengatur warna dan tata letak web adalah…",
+      "pilihan": [
+        "CSS",
+        "SQL",
+        "PDF"
+      ],
+      "jawaban": 0,
+      "penjelasan": "CSS mengatur tampilan: warna, ukuran, jarak, dan tata letak."
+    },
+    {
+      "tanya": "Kata sandi yang baik adalah…",
+      "pilihan": [
+        "Dibagikan ke teman",
+        "Panjang dan unik",
+        "Sama untuk semua akun"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Kata sandi panjang dan berbeda di tiap akun lebih sulit ditebak."
+    },
+    {
+      "tanya": "Ada pesan yang meminta kode OTP kamu. Sebaiknya…",
+      "pilihan": [
+        "Berikan agar cepat selesai",
+        "Abaikan dan jangan bagikan OTP",
+        "Balas dengan data lengkap"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Kode OTP bersifat rahasia dan tidak boleh diberikan kepada siapa pun."
+    },
+    {
+      "tanya": "1 byte sama dengan berapa bit?",
+      "pilihan": [
+        "4",
+        "8",
+        "16"
+      ],
+      "jawaban": 1,
+      "penjelasan": "1 byte terdiri dari 8 bit."
+    },
+    {
+      "tanya": "Bagian komputer yang sering disebut “otak komputer” adalah…",
+      "pilihan": [
+        "RAM",
+        "CPU",
+        "Monitor"
+      ],
+      "jawaban": 1,
+      "penjelasan": "CPU memproses instruksi dan perhitungan."
+    },
+    {
+      "tanya": "Saat presentasi, hal yang paling membantu penonton adalah…",
+      "pilihan": [
+        "Membaca slide kata demi kata",
+        "Kontak mata dan suara yang jelas",
+        "Berbicara sangat cepat"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Kontak mata dan intonasi jelas membuat pesan lebih mudah dipahami."
+    },
+    {
+      "tanya": "Format gambar yang mendukung latar transparan adalah…",
+      "pilihan": [
+        "JPG",
+        "PNG",
+        "MP3"
+      ],
+      "jawaban": 1,
+      "penjelasan": "PNG mendukung transparansi. MP3 adalah format audio."
+    }
+  ],
+  "DKV": [
+    {
+      "tanya": "Tiga warna primer dalam teori warna pigmen tradisional adalah…",
+      "pilihan": [
+        "Merah, kuning, biru",
+        "Merah, hijau, biru",
+        "Hijau, ungu, oranye"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Warna primer pigmen tradisional adalah merah, kuning, dan biru."
+    },
+    {
+      "tanya": "Mode warna yang dipakai untuk desain yang akan dicetak adalah…",
+      "pilihan": [
+        "RGB",
+        "CMYK",
+        "HEX"
+      ],
+      "jawaban": 1,
+      "penjelasan": "CMYK dipakai untuk cetak, sedangkan RGB untuk layar."
+    },
+    {
+      "tanya": "Huruf yang memiliki kaki kecil di ujung garisnya disebut…",
+      "pilihan": [
+        "Sans serif",
+        "Serif",
+        "Script"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Serif punya kaki kecil, sans serif tidak punya."
+    },
+    {
+      "tanya": "Format gambar yang berbasis vektor adalah…",
+      "pilihan": [
+        "JPG",
+        "SVG",
+        "PNG"
+      ],
+      "jawaban": 1,
+      "penjelasan": "SVG berbasis vektor, jadi tidak pecah saat diperbesar."
+    },
+    {
+      "tanya": "Aturan komposisi yang membagi bingkai menjadi sembilan bagian sama besar disebut…",
+      "pilihan": [
+        "Rule of thirds",
+        "Golden ratio",
+        "Mirror rule"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Objek utama biasanya ditaruh di titik pertemuan garis rule of thirds."
+    },
+    {
+      "tanya": "Logo yang baik sebaiknya…",
+      "pilihan": [
+        "Sederhana dan mudah diingat",
+        "Memakai banyak efek bayangan",
+        "Memakai sebanyak mungkin warna"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Logo sederhana lebih mudah dikenali dan dipakai di berbagai ukuran."
+    },
+    {
+      "tanya": "Warna komplementer dari biru adalah…",
+      "pilihan": [
+        "Oranye",
+        "Hijau",
+        "Ungu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Warna komplementer berseberangan di roda warna, yaitu biru dan oranye."
+    },
+    {
+      "tanya": "Resolusi yang umum dipakai untuk hasil cetak adalah…",
+      "pilihan": [
+        "72 dpi",
+        "300 dpi",
+        "30 dpi"
+      ],
+      "jawaban": 1,
+      "penjelasan": "300 dpi menghasilkan cetakan yang tajam."
+    }
+  ],
+  "PPLG": [
+    {
+      "tanya": "Perulangan yang dipakai saat jumlah pengulangan sudah diketahui adalah…",
+      "pilihan": [
+        "for",
+        "if",
+        "switch"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Perulangan for cocok untuk pengulangan dengan jumlah tertentu."
+    },
+    {
+      "tanya": "Perintah SQL untuk mengambil data dari tabel adalah…",
+      "pilihan": [
+        "INSERT",
+        "SELECT",
+        "DELETE"
+      ],
+      "jawaban": 1,
+      "penjelasan": "SELECT membaca data. INSERT menambah dan DELETE menghapus."
+    },
+    {
+      "tanya": "Bahasa pemrograman yang berjalan di browser untuk membuat web interaktif adalah…",
+      "pilihan": [
+        "JavaScript",
+        "SQL",
+        "Assembly"
+      ],
+      "jawaban": 0,
+      "penjelasan": "JavaScript dijalankan langsung oleh browser."
+    },
+    {
+      "tanya": "Dalam OOP, cetak biru untuk membuat objek disebut…",
+      "pilihan": [
+        "Class",
+        "Loop",
+        "Array"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Class adalah rancangan, objek adalah hasil dari rancangan itu."
+    },
+    {
+      "tanya": "Sistem kontrol versi yang populer untuk kolaborasi kode adalah…",
+      "pilihan": [
+        "Git",
+        "Excel",
+        "Paint"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Git mencatat perubahan kode dan memudahkan kerja tim."
+    },
+    {
+      "tanya": "Tipe data untuk menyimpan teks adalah…",
+      "pilihan": [
+        "Integer",
+        "String",
+        "Boolean"
+      ],
+      "jawaban": 1,
+      "penjelasan": "String menyimpan teks. Integer untuk angka bulat, boolean untuk benar atau salah."
+    },
+    {
+      "tanya": "Mesin gim yang populer dan bisa dipakai gratis untuk pemula adalah…",
+      "pilihan": [
+        "Unity",
+        "Photoshop",
+        "Word"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Unity dan Godot banyak dipakai untuk belajar membuat gim."
+    },
+    {
+      "tanya": "Fungsi primary key pada basis data adalah…",
+      "pilihan": [
+        "Mengidentifikasi tiap baris secara unik",
+        "Menghapus data otomatis",
+        "Mewarnai tabel"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Primary key membuat setiap baris punya identitas yang tidak kembar."
+    }
+  ],
+  "Animasi": [
+    {
+      "tanya": "Berapa jumlah prinsip dasar animasi yang terkenal dari studio Disney?",
+      "pilihan": [
+        "8",
+        "12",
+        "20"
+      ],
+      "jawaban": 1,
+      "penjelasan": "Ada 12 prinsip animasi dasar, antara lain squash and stretch dan anticipation."
+    },
+    {
+      "tanya": "Frame rate standar film adalah…",
+      "pilihan": [
+        "24 fps",
+        "5 fps",
+        "240 fps"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Film umumnya memakai 24 frame per detik."
+    },
+    {
+      "tanya": "Prinsip yang membuat objek terlihat lentur saat bergerak disebut…",
+      "pilihan": [
+        "Squash and stretch",
+        "Staging",
+        "Solid drawing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Squash and stretch memberi kesan bobot dan kelenturan."
+    },
+    {
+      "tanya": "Pose penting di awal dan akhir gerakan disebut…",
+      "pilihan": [
+        "Keyframe",
+        "Tweening",
+        "Rendering"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Keyframe menandai pose utama, frame di antaranya diisi oleh in-between."
+    },
+    {
+      "tanya": "Proses menghasilkan gambar akhir dari model 3D disebut…",
+      "pilihan": [
+        "Rendering",
+        "Rigging",
+        "Sculpting"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rendering mengubah adegan 3D menjadi gambar atau video."
+    },
+    {
+      "tanya": "Rangka digital yang dipasang pada model 3D agar bisa digerakkan disebut…",
+      "pilihan": [
+        "Rig",
+        "Texture",
+        "Shader"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rig berisi tulang dan kontrol untuk menggerakkan model."
+    },
+    {
+      "tanya": "Rangkaian sketsa berurutan yang merencanakan sebuah adegan disebut…",
+      "pilihan": [
+        "Storyboard",
+        "Soundtrack",
+        "Wireframe"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Storyboard menunjukkan alur dan sudut kamera sebelum animasi dibuat."
+    },
+    {
+      "tanya": "Perangkat lunak 3D yang gratis dan open source adalah…",
+      "pilihan": [
+        "Blender",
+        "Maya",
+        "3ds Max"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Blender gratis dan bisa dipakai untuk modeling, animasi, dan rendering."
+    }
+  ]
+}
