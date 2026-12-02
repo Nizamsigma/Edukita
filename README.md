@@ -75,3 +75,11 @@ Edukita/
 │   └── title.json          # Daftar title berdasarkan tingkatan level
 └── database/
     └── schema.sql          # Skema tabel profiles dan kebijakan Row Level Security (RLS)
+## Mengutak-Atik & Eksperimen di Lokal
+
+Ingin mencoba mengubah tampilan, menambah soal, atau menguji fitur baru tanpa memengaruhi versi live? Ikuti alur berikut:
+
+1. **Clone repository ke komputer:**
+   ```bash
+   git clone [https://github.com/Nizamsigma/Edukita.git](https://github.com/Nizamsigma/Edukita.git)
+   cd Edukita
