@@ -236,5 +236,152 @@
     "Menjaga data pribadi",
     "Mencari informasi dengan benar",
     "Hak cipta dasar"
+  ],
+  "Bahasa Indonesia:Mapel Wajib": [
+    "Teks eksposisi",
+    "Teks argumentasi",
+    "Teks ulasan dan resensi",
+    "Menulis karya ilmiah",
+    "Surat lamaran dan CV"
+  ],
+  "Bahasa Inggris:Mapel Wajib": [
+    "Tenses dasar",
+    "Descriptive and recount text",
+    "Procedure and report text",
+    "Expressing opinions",
+    "Job application letter"
+  ],
+  "Matematika:Mapel Wajib": [
+    "Fungsi dan persamaan kuadrat",
+    "Trigonometri",
+    "Barisan dan deret",
+    "Peluang dan statistika",
+    "Logika matematika"
+  ],
+  "PPKn": [
+    "Pancasila sebagai dasar negara",
+    "UUD 1945 dan konstitusi",
+    "Hak dan kewajiban warga negara",
+    "Bhinneka Tunggal Ika",
+    "Wawasan Nusantara dan bela negara"
+  ],
+  "PJOK": [
+    "Permainan bola besar",
+    "Atletik",
+    "Senam lantai",
+    "Kebugaran jasmani",
+    "Gaya hidup sehat"
+  ],
+  "Informatika:Mapel Wajib": [
+    "Berpikir komputasional",
+    "Jaringan dan internet",
+    "Analisis data",
+    "Algoritma dan pemrograman",
+    "Dampak sosial informatika"
+  ],
+  "Bahasa Jawa": [
+    "Unggah-ungguh basa",
+    "Aksara Jawa",
+    "Tembang macapat",
+    "Geguritan",
+    "Wayang dan budaya Jawa"
+  ],
+  "Sejarah": [
+    "Kerajaan Hindu-Buddha",
+    "Kerajaan Islam di Nusantara",
+    "Kolonialisme dan imperialisme",
+    "Pergerakan nasional",
+    "Proklamasi dan mempertahankan kemerdekaan"
+  ],
+  "Matematika Peminatan": [
+    "Limit fungsi",
+    "Turunan",
+    "Integral",
+    "Matriks",
+    "Vektor"
+  ],
+  "Geografi": [
+    "Dinamika litosfer",
+    "Atmosfer dan hidrosfer",
+    "Peta dan penginderaan jauh",
+    "Sumber daya alam",
+    "Mitigasi bencana"
+  ],
+  "Sosiologi": [
+    "Interaksi sosial",
+    "Struktur dan diferensiasi sosial",
+    "Konflik dan integrasi",
+    "Perubahan sosial",
+    "Penelitian sosial"
+  ],
+  "Sejarah Peminatan": [
+    "Peradaban awal dunia",
+    "Revolusi dunia",
+    "Perang Dunia",
+    "Perang Dingin",
+    "Sejarah lokal Indonesia"
+  ],
+  "Seni Tari": [
+    "Unsur gerak, ruang, dan waktu",
+    "Tari tradisional daerah",
+    "Tari kreasi",
+    "Koreografi dasar",
+    "Pementasan tari"
+  ],
+  "Seni Rupa": [
+    "Unsur seni rupa",
+    "Menggambar dan melukis",
+    "Seni patung dan kriya",
+    "Komposisi karya",
+    "Pameran karya"
+  ],
+  "Seni Musik": [
+    "Notasi dan tempo",
+    "Alat musik tradisional dan modern",
+    "Teknik vokal",
+    "Ansambel",
+    "Apresiasi musik"
+  ],
+  "Islam": [
+    "Akidah dan rukun iman",
+    "Ibadah dan fikih",
+    "Akhlak mulia",
+    "Sejarah peradaban Islam",
+    "Al-Quran dan hadis"
+  ],
+  "Kristen": [
+    "Iman dan Alkitab",
+    "Kehidupan Yesus Kristus",
+    "Kasih dan pelayanan",
+    "Sejarah gereja",
+    "Hidup bermasyarakat"
+  ],
+  "Katolik": [
+    "Kitab Suci dan Tradisi",
+    "Yesus Kristus",
+    "Sakramen",
+    "Gereja dan umat",
+    "Iman dalam kehidupan sehari-hari"
+  ],
+  "Hindu": [
+    "Panca Sraddha",
+    "Tri Kaya Parisudha",
+    "Catur Marga",
+    "Hari raya Hindu",
+    "Weda dan susastra"
+  ],
+  "Buddha": [
+    "Tiga Permata (Tiratana)",
+    "Empat Kebenaran Mulia",
+    "Jalan Mulia Berunsur Delapan",
+    "Hari raya Buddha",
+    "Kitab Tripitaka"
+  ],
+  "Khonghucu": [
+    "Lima kebajikan (Wu Chang)",
+    "Ajaran Nabi Kongzi",
+    "Kitab Si Shu Wu Jing",
+    "Hari raya Khonghucu",
+    "Hidup rukun dalam masyarakat"
   ]
 }

@@ -654,5 +654,399 @@
       "jawaban": 0,
       "penjelasan": "Blender gratis dan bisa dipakai untuk modeling, animasi, dan rendering."
     }
+  ],
+  "PPKn": [
+    {
+      "tanya": "Sila pertama Pancasila berbunyi…",
+      "pilihan": [
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang adil dan beradab",
+        "Persatuan Indonesia"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sila pertama adalah Ketuhanan Yang Maha Esa."
+    },
+    {
+      "tanya": "Semboyan negara Indonesia adalah…",
+      "pilihan": [
+        "Bhinneka Tunggal Ika",
+        "Tut Wuri Handayani",
+        "Garuda Pancasila"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu."
+    },
+    {
+      "tanya": "UUD 1945 disahkan oleh PPKI pada tanggal…",
+      "pilihan": [
+        "18 Agustus 1945",
+        "17 Agustus 1945",
+        "1 Juni 1945"
+      ],
+      "jawaban": 0,
+      "penjelasan": "UUD 1945 disahkan sehari setelah proklamasi, yaitu 18 Agustus 1945."
+    },
+    {
+      "tanya": "Lembaga yang berwenang menguji undang-undang terhadap UUD 1945 adalah…",
+      "pilihan": [
+        "Mahkamah Konstitusi",
+        "Mahkamah Agung",
+        "DPR"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pengujian undang-undang terhadap UUD adalah wewenang Mahkamah Konstitusi."
+    },
+    {
+      "tanya": "Contoh sikap toleransi adalah…",
+      "pilihan": [
+        "Menghormati teman yang berbeda keyakinan",
+        "Memaksakan pendapat",
+        "Menjauhi teman beda suku"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Toleransi berarti menghargai perbedaan."
+    }
+  ],
+  "PJOK": [
+    {
+      "tanya": "Jumlah pemain satu tim bola voli di lapangan adalah…",
+      "pilihan": [
+        "6",
+        "5",
+        "11"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Satu tim bola voli bermain dengan 6 pemain di lapangan."
+    },
+    {
+      "tanya": "Pemanasan sebelum olahraga berfungsi untuk…",
+      "pilihan": [
+        "Menyiapkan otot dan mencegah cedera",
+        "Membuat cepat lelah",
+        "Menambah tinggi badan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pemanasan menaikkan suhu otot dan mengurangi risiko cedera."
+    },
+    {
+      "tanya": "Jumlah pemain satu tim sepak bola di lapangan adalah…",
+      "pilihan": [
+        "11",
+        "9",
+        "7"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Satu tim sepak bola bermain dengan 11 pemain."
+    },
+    {
+      "tanya": "Kemampuan jantung dan paru-paru bekerja lama saat olahraga disebut…",
+      "pilihan": [
+        "Daya tahan kardiorespirasi",
+        "Kelentukan",
+        "Kekuatan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Itu disebut daya tahan kardiorespirasi."
+    },
+    {
+      "tanya": "Lari jarak pendek dengan kecepatan penuh disebut…",
+      "pilihan": [
+        "Sprint",
+        "Maraton",
+        "Lari gawang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sprint adalah lari cepat jarak pendek."
+    }
+  ],
+  "Seni": [
+    {
+      "tanya": "Tari Saman berasal dari daerah…",
+      "pilihan": [
+        "Aceh",
+        "Bali",
+        "Papua"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tari Saman berasal dari suku Gayo di Aceh."
+    },
+    {
+      "tanya": "Tari Kecak terkenal berasal dari…",
+      "pilihan": [
+        "Bali",
+        "Jawa Barat",
+        "Sumatra Barat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tari Kecak adalah tari khas Bali."
+    },
+    {
+      "tanya": "Teknik melukis dengan cat yang diencerkan air disebut…",
+      "pilihan": [
+        "Akuarel",
+        "Pastel",
+        "Mozaik"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Akuarel memakai cat air yang transparan."
+    },
+    {
+      "tanya": "Karya seni rupa tiga dimensi disebut…",
+      "pilihan": [
+        "Patung",
+        "Lukisan",
+        "Poster"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Patung memiliki panjang, lebar, dan tinggi."
+    },
+    {
+      "tanya": "Alat musik angklung berasal dari…",
+      "pilihan": [
+        "Jawa Barat",
+        "Sulawesi",
+        "Kalimantan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Angklung adalah alat musik bambu dari tanah Sunda, Jawa Barat."
+    },
+    {
+      "tanya": "Istilah tempo musik yang berarti cepat adalah…",
+      "pilihan": [
+        "Allegro",
+        "Adagio",
+        "Andante"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Allegro cepat, adagio lambat, andante sedang."
+    }
+  ],
+  "Informatika": [
+    {
+      "tanya": "Urutan langkah logis untuk menyelesaikan masalah disebut…",
+      "pilihan": [
+        "Algoritma",
+        "Basis data",
+        "Protokol"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Algoritma adalah langkah-langkah penyelesaian masalah."
+    },
+    {
+      "tanya": "Alamat unik sebuah perangkat dalam jaringan internet disebut…",
+      "pilihan": [
+        "IP address",
+        "Password",
+        "Cache"
+      ],
+      "jawaban": 0,
+      "penjelasan": "IP address mengidentifikasi perangkat di jaringan."
+    },
+    {
+      "tanya": "Penipuan lewat pesan palsu untuk mencuri data disebut…",
+      "pilihan": [
+        "Phishing",
+        "Streaming",
+        "Rendering"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Phishing menipu korban agar memberikan data pribadi."
+    },
+    {
+      "tanya": "Bilangan biner hanya memakai angka…",
+      "pilihan": [
+        "0 dan 1",
+        "0 sampai 9",
+        "1 dan 2"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Komputer bekerja dengan sistem biner, yaitu 0 dan 1."
+    },
+    {
+      "tanya": "Spreadsheet seperti Excel dipakai untuk…",
+      "pilihan": [
+        "Mengolah data berbentuk tabel dan angka",
+        "Mengedit video",
+        "Menggambar model 3D"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Spreadsheet cocok untuk menghitung dan merapikan data tabel."
+    }
+  ],
+  "B. Jawa": [
+    {
+      "tanya": "Matur nuwun artinya…",
+      "pilihan": [
+        "Terima kasih",
+        "Selamat pagi",
+        "Maaf"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Matur nuwun adalah ungkapan terima kasih dalam krama."
+    },
+    {
+      "tanya": "Aksara Jawa juga disebut…",
+      "pilihan": [
+        "Hanacaraka",
+        "Lontara",
+        "Rencong"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Hanacaraka adalah nama lain aksara Jawa."
+    },
+    {
+      "tanya": "Basa krama dipakai untuk berbicara kepada…",
+      "pilihan": [
+        "Orang yang lebih tua atau dihormati",
+        "Teman sebaya yang akrab",
+        "Hewan peliharaan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Krama dipakai untuk menghormati lawan bicara."
+    },
+    {
+      "tanya": "Sugeng enjing artinya…",
+      "pilihan": [
+        "Selamat pagi",
+        "Selamat malam",
+        "Selamat tinggal"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sugeng enjing berarti selamat pagi."
+    },
+    {
+      "tanya": "Tembang macapat yang menggambarkan awal kehidupan manusia di alam rahim adalah…",
+      "pilihan": [
+        "Maskumambang",
+        "Pocung",
+        "Kinanthi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Maskumambang berada di urutan pertama, menggambarkan masa dalam kandungan."
+    }
+  ],
+  "Sejarah": [
+    {
+      "tanya": "Kerajaan Hindu tertua di Indonesia adalah…",
+      "pilihan": [
+        "Kutai",
+        "Majapahit",
+        "Sriwijaya"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kerajaan Kutai di Kalimantan Timur adalah yang tertua."
+    },
+    {
+      "tanya": "Candi Borobudur dibangun pada masa dinasti…",
+      "pilihan": [
+        "Syailendra",
+        "Sanjaya",
+        "Majapahit"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Borobudur dibangun oleh Dinasti Syailendra."
+    },
+    {
+      "tanya": "Sumpah Palapa diucapkan oleh…",
+      "pilihan": [
+        "Gajah Mada",
+        "Hayam Wuruk",
+        "Raden Wijaya"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gajah Mada bersumpah menyatukan Nusantara."
+    },
+    {
+      "tanya": "VOC didirikan pada tahun…",
+      "pilihan": [
+        "1602",
+        "1800",
+        "1511"
+      ],
+      "jawaban": 0,
+      "penjelasan": "VOC didirikan Belanda pada tahun 1602."
+    },
+    {
+      "tanya": "Peristiwa Rengasdengklok terjadi sebelum…",
+      "pilihan": [
+        "Proklamasi kemerdekaan",
+        "Sumpah Pemuda",
+        "Perang Diponegoro"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rengasdengklok terjadi 16 Agustus 1945, sehari sebelum proklamasi."
+    }
+  ],
+  "Agama": [
+    {
+      "tanya": "Rukun Islam ada berapa?",
+      "pilihan": [
+        "5",
+        "6",
+        "7"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rukun Islam ada lima, dimulai dari syahadat."
+    },
+    {
+      "tanya": "Kitab suci umat Kristen adalah…",
+      "pilihan": [
+        "Alkitab",
+        "Weda",
+        "Tripitaka"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Alkitab terdiri dari Perjanjian Lama dan Perjanjian Baru."
+    },
+    {
+      "tanya": "Pemimpin tertinggi Gereja Katolik sedunia adalah…",
+      "pilihan": [
+        "Paus",
+        "Pendeta",
+        "Biksu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Paus berkedudukan di Vatikan."
+    },
+    {
+      "tanya": "Kitab suci tertua agama Hindu adalah…",
+      "pilihan": [
+        "Weda",
+        "Tripitaka",
+        "Al-Quran"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Weda adalah kitab suci agama Hindu."
+    },
+    {
+      "tanya": "Hari Raya Waisak memperingati peristiwa dalam kehidupan…",
+      "pilihan": [
+        "Buddha Gautama",
+        "Nabi Muhammad",
+        "Yesus Kristus"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Waisak memperingati kelahiran, pencerahan, dan wafatnya Buddha Gautama."
+    },
+    {
+      "tanya": "Nabi Kongzi (Konfusius) dihormati dalam agama…",
+      "pilihan": [
+        "Khonghucu",
+        "Hindu",
+        "Buddha"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ajaran Nabi Kongzi menjadi dasar agama Khonghucu."
+    },
+    {
+      "tanya": "Sikap saling menghormati antarumat beragama disebut…",
+      "pilihan": [
+        "Toleransi",
+        "Fanatisme",
+        "Diskriminasi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Toleransi menjaga kerukunan antarumat beragama."
+    }
   ]
 }

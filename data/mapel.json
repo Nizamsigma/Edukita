@@ -51,7 +51,7 @@
       "warna": "#7f9bff"
     }
   ],
-  "SMA": [
+  "SMA IPA": [
     {
       "nama": "Fisika",
       "ikon": "⚛️",
@@ -71,10 +71,40 @@
       "warna": "#ff6b57"
     },
     {
+      "nama": "Matematika Peminatan",
+      "ikon": "🧮",
+      "materi": 26,
+      "warna": "#ffd93d",
+      "kuis": "Matematika"
+    }
+  ],
+  "SMA IPS": [
+    {
       "nama": "Ekonomi",
       "ikon": "📈",
       "materi": 20,
       "warna": "#ffd93d"
+    },
+    {
+      "nama": "Geografi",
+      "ikon": "🗺️",
+      "materi": 24,
+      "warna": "#2bb88a",
+      "kuis": "IPS"
+    },
+    {
+      "nama": "Sosiologi",
+      "ikon": "👥",
+      "materi": 22,
+      "warna": "#ff6b57",
+      "kuis": "IPS"
+    },
+    {
+      "nama": "Sejarah Peminatan",
+      "ikon": "🏛️",
+      "materi": 20,
+      "warna": "#c084fc",
+      "kuis": "Sejarah"
     }
   ],
   "SMK DKV": [
@@ -189,6 +219,91 @@
       "ikon": "🎬",
       "materi": 24,
       "warna": "#fb923c"
+    }
+  ],
+  "Mapel Wajib": [
+    {
+      "nama": "Bahasa Indonesia",
+      "ikon": "📖",
+      "materi": 28,
+      "warna": "#ff6b57",
+      "kuis": "Bahasa"
+    },
+    {
+      "nama": "Bahasa Inggris",
+      "ikon": "🔤",
+      "materi": 26,
+      "warna": "#7f9bff",
+      "kuis": "Bahasa"
+    },
+    {
+      "nama": "Matematika",
+      "ikon": "🔢",
+      "materi": 30,
+      "warna": "#ffd93d",
+      "kuis": "Matematika"
+    },
+    {
+      "nama": "PPKn",
+      "ikon": "🦅",
+      "materi": 20,
+      "warna": "#2bb88a",
+      "kuis": "PPKn"
+    },
+    {
+      "nama": "PJOK",
+      "ikon": "⚽",
+      "materi": 18,
+      "warna": "#fb923c",
+      "kuis": "PJOK"
+    },
+    {
+      "nama": "Seni Budaya",
+      "ikon": "🎭",
+      "materi": 24,
+      "warna": "#c084fc",
+      "kuis": "Seni",
+      "pilihan": [
+        "Seni Tari",
+        "Seni Rupa",
+        "Seni Musik"
+      ]
+    },
+    {
+      "nama": "Informatika",
+      "ikon": "💻",
+      "materi": 22,
+      "warna": "#7f9bff",
+      "kuis": "Informatika"
+    },
+    {
+      "nama": "Bahasa Jawa",
+      "ikon": "🏯",
+      "materi": 16,
+      "warna": "#ff6b57",
+      "kuis": "B. Jawa"
+    },
+    {
+      "nama": "Sejarah",
+      "ikon": "🏺",
+      "materi": 24,
+      "warna": "#ffd93d",
+      "kuis": "Sejarah"
+    },
+    {
+      "nama": "Pendidikan Agama",
+      "ikon": "🕊️",
+      "materi": 18,
+      "warna": "#2bb88a",
+      "kuis": "Agama",
+      "pilihan": [
+        "Islam",
+        "Kristen",
+        "Katolik",
+        "Hindu",
+        "Buddha",
+        "Khonghucu"
+      ]
     }
   ],
   "Umum": [
