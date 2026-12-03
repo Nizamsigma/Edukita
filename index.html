@@ -1,19 +1,18 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23ffd93d' stroke='%2318181b' stroke-width='1.5' d='M12 2c1.2 6.2 3.8 8.8 10 10-6.2 1.2-8.8 3.8-10 10-1.2-6.2-3.8-8.8-10-10 6.2-1.2 8.8-3.8 10-10z'/></svg>">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>EduKita – Platform Belajar Online</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
 <div class="wrap bar">
-<a class="logo" href="#top"><span class="lg">E</span>EduKita</a><a class="logo" href="#top"><span class="lg">✦</span><span>EduKita</span></a>
+<a class="logo" href="#top"><span class="lg">E</span>EduKita</a>
 <nav aria-label="Menu utama"><a href="#kelas">Kelas</a><a href="#fitur">Fitur</a><a href="#cara">Cara belajar</a></nav>
 <div class="act"><button id="tg" class="ic" aria-label="Ganti tema terang atau gelap"></button>
 <span id="ga" class="act"><button class="btn sm y" data-open="masuk">Masuk</button><button class="btn sm" data-open="daftar">Daftar</button></span>
@@ -32,7 +31,9 @@
 <aside class="note" aria-label="Kuis singkat">
 <span class="tag">Kuis harian</span>
 <div class="cats" id="cats" role="group" aria-label="Pilih kategori soal"></div>
-<div id="qb"></div>
+<h3>5 soal acak, 20 detik per soal</h3>
+<p class="mu" style="margin-bottom:20px">Pilih kategori, jawab secepat mungkin, kumpulkan XP, lalu naik level.</p>
+<button type="button" class="btn y big" id="qgo">Mulai kuis</button>
 <p class="mu stat" id="st"></p>
 </aside>
 </section>
@@ -78,7 +79,7 @@
 <div class="names">
 <span class="chip">Muhammad Nizam Al Jabbar H<i>/23</i></span>
 <span class="chip">Dylan Favian Yardani<i>/13</i></span>
-<span class="chip">Sean Alexander Maulana Rizqi<i>32</i></span>
+<span class="chip">Sean Alexander Maulana Rizqi<i>/32</i></span>
 </div>
 </div>
 <p class="fine">EduKita, website edukasi untuk belajar jadi lebih mudah dan menyenangkan.</p>
@@ -89,6 +90,7 @@
 
 <dialog id="sj" aria-labelledby="sjt"><button class="x" id="sjx" aria-label="Tutup">×</button>
 <div class="pcard" style="margin-top:6px"><div class="bigav" id="sjico"></div><div><h2 id="sjt" style="font-size:1.5rem"></h2><p class="mu" id="sjs"></p></div></div>
+<div class="tabs" id="sjch" hidden style="margin:14px 0 0"></div>
 <h3 style="font-size:1.1rem;margin:16px 0 8px">Materi yang dipelajari</h3>
 <ul class="tp" id="sjl"></ul>
 <button class="btn" id="sjgo" style="width:100%"></button></dialog>
@@ -123,7 +125,13 @@
 <p class="mu" id="md" style="margin-top:14px;font-size:.8rem"></p>
 </dialog>
 
-<script src="js/config.js"></script>
-<script src="js/app.js"></script>
+<div class="qz" id="qz" hidden role="dialog" aria-modal="true" aria-label="Kuis harian">
+<div class="qzb"><button type="button" class="qzx" id="qzx" aria-label="Keluar dari kuis">×</button><span class="badge" id="qzc"></span><div class="qp" id="qzp"></div><span class="qk" id="qzk" hidden></span><span class="badge" id="qzs">Skor 0</span></div>
+<div class="tb" id="qzt" hidden></div>
+<div class="qzm" id="qzm"></div>
+<div class="qzf" id="qzf" aria-hidden="true"></div>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
