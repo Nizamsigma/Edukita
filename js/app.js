@@ -1,14 +1,14 @@
 /* EduKita, dibuat oleh Kelompok 5:
    Muhammad Nizam Al Jabbar H/23, Dylan Favian Yardani/13, Sean Alexander Maulana Rizqi
-   Data (mapel, materi, soal, title, profil, fitur) dibaca dari folder data/*.json
-   Konfigurasi database ada di js/config.js */
+   Data (mapel, materi, soal, title, profil, fitur) dibaca dari file .json di folder yang sama
+   Konfigurasi database ada di config.js */
 (async function(){
 let D,TP,B,TL,AV,CL;
 /* ===== 0. Memuat data JSON ===== */
 try{
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
-const [mp,mt,sl,tt,pf,ft]=await Promise.all(["data/mapel.json","data/materi.json","data/soal.json","data/title.json","data/profil.json","data/fitur.json"].map(get));
-D=Object.fromEntries(Object.entries(mp).map(([k,v])=>[k,v.map(o=>[o.nama,o.ikon,o.materi,o.warna])]));
+const [mp,mt,sl,tt,pf,ft]=await Promise.all(["mapel.json","materi.json","soal.json","title.json","profil.json","fitur.json"].map(get));
+D=Object.fromEntries(Object.entries(mp).map(([k,v])=>[k,v.map(o=>[o.nama,o.ikon,o.materi,o.warna,o.pilihan,o.kuis])]));
 TP=mt;
 B=Object.fromEntries(Object.entries(sl).map(([k,v])=>[k,v.map(o=>[o.tanya,o.pilihan,o.jawaban,o.penjelasan])]));
 TL=tt.map(o=>[o.level,o.nama]);AV=pf.avatar;CL=pf.warna;
@@ -33,41 +33,93 @@ Object.keys(D).forEach(k=>{const b=document.createElement("button");b.textConten
 show("SD");
 
 /* ===== 2. Kuis harian ===== */
-const KEYS=Object.keys(B),qb=document.getElementById("qb"),cats=document.getElementById("cats"),st=document.getElementById("st");
-let cat="Semua",R=[],i=0,s=0;
-const DK="edukita-"+new Date().toLocaleDateString("sv");
+const KEYS=Object.keys(B),gid=id=>document.getElementById(id),cats=gid("cats"),st=gid("st");
+let cat="Semua",R=[],i=0,s=0,streak=0,best=0,tmr=0,cdt=0,lock=false;
+const DK="edukita-"+new Date().toLocaleDateString("sv"),TIME=20,COL=["#2748e8","#d6402f","#178a63","#8b45d8"];
+const mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const shuf=a=>{a=[...a];for(let j=a.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a};
 const load=()=>{try{return JSON.parse(localStorage.getItem(DK))||{n:0,b:0}}catch(e){return{n:0,b:0}}};
 function stat(){const d=load();st.textContent=d.n?`Hari ini kamu sudah ${d.n} kali main, skor terbaik ${d.b} dari 5.`:"Belum ada kuis hari ini. Yuk mulai!"}
 function save(){const d=load();d.n++;d.b=Math.max(d.b,s);try{localStorage.setItem(DK,JSON.stringify(d))}catch(e){}stat();Auth.score(s)}
-function newRound(){
+function count(to,ms,cb){const t0=performance.now(),run=t=>{const p=Math.min(1,(t-t0)/ms);cb(Math.round(to*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(run)};requestAnimationFrame(run)}
+function burst(src,n){
+const f=gid("qzf"),r=src?src.getBoundingClientRect():{left:window.innerWidth/2,top:window.innerHeight/2,width:0,height:0},x=r.left+r.width/2,y=r.top+r.height/2;
+for(let j=0;j<(n||26);j++){const p=mk("i","cf"),a=Math.random()*Math.PI*2,d=90+Math.random()*190;
+p.style.cssText=`--x:${x}px;--y:${y}px;--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d-60}px;--r:${Math.random()*720-360}deg;--c:${["#ffd93d","#2bb88a","#ff6b57","#7f9bff","#fff"][j%5]}`;
+f.appendChild(p);setTimeout(()=>p.remove(),1100)}
+}
+function startQuiz(){
 const pool=(cat==="Semua"?KEYS:[cat]).flatMap(k=>B[k].map(x=>({m:k,q:x[0],o:x[1],a:x[2],e:x[3]})));
 R=shuf(pool).slice(0,5).map(q=>{const o=shuf(q.o.map((t,j)=>({t,c:j===q.a})));return{...q,o:o.map(x=>x.t),a:o.findIndex(x=>x.c)}});
-i=0;s=0;quiz();
+i=0;s=0;streak=0;best=0;lock=false;clearTimeout(tmr);clearTimeout(cdt);
+gid("qz").hidden=false;document.body.classList.add("qz-open");
+gid("qzc").textContent=cat==="Semua"?"Semua kategori":cat;gid("qzs").textContent="Skor 0";gid("qzk").hidden=true;gid("qzt").hidden=true;
+gid("qzp").replaceChildren(...R.map(()=>mk("i")));
+let n=3;const m=gid("qzm"),tick=()=>{m.replaceChildren(mk("div","cd"+(n?"":" go"),n?n:"Mulai!"));if(n--===0){cdt=setTimeout(ask,700);return}cdt=setTimeout(tick,850)};
+tick();
 }
-function quiz(){
-const n=R.length;
-if(i>=n){
+function closeQuiz(){clearTimeout(tmr);clearTimeout(cdt);gid("qz").hidden=true;document.body.classList.remove("qz-open");gid("qzf").replaceChildren();stat()}
+function ask(){
+const c=R[i],n=R.length,m=gid("qzm"),t=gid("qzt");lock=false;
+gid("qzp").replaceChildren(...R.map((_,j)=>mk("i",j<i?"d":j===i?"on":"")));
+const card=mk("div","qq"),box=mk("div","qo");
+card.append(mk("div","qmeta",`${c.m}, soal ${i+1} dari ${n}`),mk("h2","",c.q));
+c.o.forEach((x,k)=>{const b=mk("button","qa");b.type="button";b.style.setProperty("--c",COL[k]);b.style.setProperty("--n",k);b.append(mk("b","","ABCD"[k]),mk("span","",x));b.onclick=()=>answer(k);box.appendChild(b)});
+m.replaceChildren(card,box);
+t.hidden=false;t.replaceChildren(mk("i"));
+tmr=setTimeout(()=>answer(-1),TIME*1000);
+}
+function answer(k){
+if(lock)return;lock=true;clearTimeout(tmr);
+const c=R[i],m=gid("qzm"),bs=m.querySelectorAll(".qa"),ok=k===c.a,tb=gid("qzt").firstChild,card=m.querySelector(".qq");
+if(tb)tb.style.animationPlayState="paused";
+bs.forEach((b,j)=>{b.disabled=true;b.classList.add(j===c.a?"ok":j===k?"no":"dim")});
+card.classList.add(ok?"glow":"shake");
+if(ok){s++;streak++;best=Math.max(best,streak);burst(bs[k])}else streak=0;
+gid("qzs").textContent="Skor "+s;
+const sk=gid("qzk");sk.hidden=streak<2;if(streak>=2){sk.textContent="🔥 "+streak+" beruntun";sk.classList.remove("pop");void sk.offsetWidth;sk.classList.add("pop")}
+const e=mk("div","qe "+(ok?"good":"bad")),tx=mk("div","qt"),nb=mk("button","btn y",i+1<R.length?"Soal berikutnya":"Lihat hasil");
+tx.append(mk("b","",k<0?"Waktu habis!":ok?"Benar!":"Belum tepat."),mk("span","",c.e));
+nb.type="button";nb.onclick=()=>{i++;i<R.length?ask():finish()};
+e.append(tx,nb);m.appendChild(e);nb.focus();
+}
+function finish(){
+const u=Auth.user,xp0=(u&&u.p&&u.p.xp)||0,n=R.length;
 save();
-qb.innerHTML=`<div class="top"><span class="mu">Selesai</span><span class="badge">${s} dari ${n}</span></div><div class="pb"><b style="width:100%"></b></div><h3>${s===n?"Sempurna! 🎉":s>=n-2?"Keren, hampir sempurna! 👏":"Terus semangat! 💪"}</h3><p class="mu" style="margin:8px 0 18px">Kamu menjawab benar ${s} dari ${n} soal. Soal berikutnya akan diacak ulang.</p><div id="xpg"></div><button class="btn y" id="rs">Main lagi dengan soal baru</button>`;
-document.getElementById("rs").onclick=newRound;showXp();
-return;
+const g=u&&u.p&&u.p.last,l0=lv(xp0),l1=lv((u&&u.p&&u.p.xp)||0),pc=l=>l.need?l.cur/l.need*100:100;
+clearTimeout(tmr);gid("qzt").hidden=true;gid("qzk").hidden=true;
+gid("qzp").replaceChildren(...R.map(()=>mk("i","d")));
+const box=mk("div","rs"),stars=mk("div","stars"),ring=mk("div","ring2"),num=mk("b","0"),sc=s>=5?3:s>=3?2:s>=1?1:0;
+for(let j=0;j<3;j++){const x=mk("span",j<sc?"on":"","★");x.style.setProperty("--d",j*350+600+"ms");stars.appendChild(x)}
+ring.append(num,mk("small","","dari "+n));
+box.append(stars,ring,mk("h2","",s===n?"Sempurna! 🎉":s>=3?"Keren sekali! 👏":"Terus semangat! 💪"),mk("p","qsub",`Benar ${s} dari ${n}, rekor beruntun ${best}.`));
+if(g){
+const xb=mk("div","xpb"),xt=mk("b","","+0 XP"),lt=mk("span","",`Level ${l0.L}`),lb=mk("div","lb"),bar=mk("i");
+lb.appendChild(bar);xb.append(xt,lt,lb);box.appendChild(xb);bar.style.width=pc(l0)+"%";
+setTimeout(()=>count(g.g,1000,v=>{xt.textContent="+"+v+" XP"}),600);
+setTimeout(()=>{bar.style.transition="width 1s ease";bar.style.width=(g.up?100:pc(l1))+"%";
+if(g.up)setTimeout(()=>{lt.textContent="Level "+l1.L;box.insertBefore(mk("div","up","⬆ NAIK LEVEL "+l1.L+"!"),xb);burst(null,70);bar.style.transition="none";bar.style.width="0";void bar.offsetWidth;bar.style.transition="width .8s ease";bar.style.width=pc(l1)+"%"},1100)},900);
+ui();
+}else{const lg=mk("button","btn","Masuk supaya XP tercatat");lg.type="button";lg.onclick=()=>openDlg("masuk");box.append(mk("p","qsub","XP dan levelmu hanya tercatat kalau kamu login."),lg)}
+const act=mk("div","ract"),a1=mk("button","btn y","Main lagi"),a2=mk("button","btn","Tutup");
+a1.type=a2.type="button";a1.onclick=startQuiz;a2.onclick=closeQuiz;act.append(a1,a2);box.appendChild(act);
+gid("qzm").replaceChildren(box);
+count(s,900,v=>{num.textContent=v;ring.style.setProperty("--p",v/n*100)});
+if(s===n)setTimeout(()=>burst(ring,60),1000);
 }
-const c=R[i];
-qb.innerHTML=`<div class="top"><span class="mu">${c.m}, soal ${i+1} dari ${n}</span><span class="badge">Skor ${s}</span></div><div class="pb"><b style="width:${i/n*100}%"></b></div><h3>${c.q}</h3><div class="opts">${c.o.map((t,k)=>`<button class="opt" data-k="${k}">${t}</button>`).join("")}</div><div id="ex"></div>`;
-const ob=qb.querySelectorAll(".opt");
-ob.forEach(e=>e.onclick=()=>{
-const k=+e.dataset.k,ok=k===c.a;if(ok)s++;
-ob.forEach((x,j)=>{x.disabled=true;if(j===c.a)x.classList.add("ok");else if(j===k)x.classList.add("no")});
-document.getElementById("ex").innerHTML=`<div class="exp${ok?"":" bad"}"><b>${ok?"Benar!":"Belum tepat."}</b> ${c.e}</div><button class="btn sm" id="nx">${i+1<n?"Soal berikutnya":"Lihat hasil"}</button>`;
-const nx=document.getElementById("nx");nx.focus();nx.onclick=()=>{i++;quiz()};
+document.addEventListener("keydown",e=>{
+if(gid("qz").hidden)return;
+if(e.key==="Escape")return closeQuiz();
+const bs=gid("qzm").querySelectorAll(".qa"),k="1234".indexOf(e.key)>=0?+e.key-1:"abcd".indexOf(e.key.toLowerCase());
+if(k>=0&&bs[k]&&!lock)return answer(k);
+if(e.key==="Enter"){const nb=gid("qzm").querySelector(".qe .btn");if(nb)nb.click()}
 });
-}
-["Semua",...KEYS].forEach(k=>{const b=document.createElement("button");b.textContent=k;b.dataset.k=k;b.onclick=()=>{cat=k;cats.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k===k));newRound()};cats.appendChild(b)});
+["Semua",...KEYS].forEach(k=>{const b=mk("button",null,k);b.type="button";b.dataset.k=k;b.onclick=()=>{cat=k;cats.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k===k))};cats.appendChild(b)});
 cats.firstChild.setAttribute("aria-pressed","true");
-newRound();stat();
+gid("qgo").onclick=startQuiz;gid("qzx").onclick=closeQuiz;
+stat();
 
-/* ===== 3. Autentikasi dan database. Konfigurasi Supabase ada di js/config.js, skema tabel di database/schema.sql ===== */
+/* ===== 3. Autentikasi dan database. Konfigurasi Supabase ada di config.js, skema tabel di schema.sql ===== */
 const SB=!!(CFG.supabaseUrl&&CFG.supabaseKey);
 const $=id=>document.getElementById(id);
 const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -218,17 +270,22 @@ Auth.init().then(()=>{ui();renderRank()});
 /* ===== 7. Jendela materi per mapel ===== */
 const QC=(n,k)=>/^SMK /.test(k)?k.slice(4):/Matematika/.test(n)?"Matematika":/Bahasa/.test(n)?"Bahasa":/^(IPA|Fisika|Kimia|Biologi)/.test(n)?"IPA":/^(IPS|Ekonomi)/.test(n)?"IPS":"Umum";
 let sjc;
+function fillTopics(list){$("sjl").replaceChildren(...list.map(t=>{const li=document.createElement("li");li.textContent=t;return li}))}
 function openSj(k,j){
-const [n,e,m,c]=D[k][j];sjc=QC(n,k);
+const [n,e,m,c,pl,kz]=D[k][j];sjc=kz||QC(n,k);
 $("sjico").textContent=e;$("sjico").style.background=c;$("sjt").textContent=n;
 $("sjs").textContent=`Jenjang ${k}, ${m} materi dan ${Math.round(m/2)} kuis`;
-$("sjl").replaceChildren(...(TP[n+":"+k]||TP[n]||[]).map(t=>{const li=document.createElement("li");li.textContent=t;return li}));
+const ch=$("sjch");ch.replaceChildren();ch.hidden=!pl;
+if(pl){
+pl.forEach(p=>{const b=document.createElement("button");b.type="button";b.textContent=p;b.onclick=()=>{ch.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("sjt").textContent=n+": "+p;fillTopics(TP[p]||[])};ch.appendChild(b)});
+ch.firstChild.click();
+}else fillTopics(TP[n+":"+k]||TP[n]||[]);
 $("sjgo").textContent="Latihan soal "+sjc;
 $("sj").showModal();
 }
 $("sjx").onclick=()=>$("sj").close();
 $("sj").onclick=e=>{if(e.target===$("sj"))$("sj").close()};
-$("sjgo").onclick=()=>{$("sj").close();cat=sjc;cats.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k===sjc));newRound();document.getElementById("top").scrollIntoView({behavior:"smooth"})};
+$("sjgo").onclick=()=>{$("sj").close();cat=sjc;cats.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.k===sjc));startQuiz()};
 
 /* ===== 8. Tema terang dan gelap ===== */
 const r=document.documentElement,tg=document.getElementById("tg");
