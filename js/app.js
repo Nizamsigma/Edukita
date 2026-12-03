@@ -151,15 +151,32 @@ try{await post({...base,username:p.un||null,school:p.sc||null,grade:p.gr||null,a
 catch(e){if(/Could not find|column/i.test(e.message))await post(base);else throw e}
 },
 async upload(d){
-const u=this.user,t=LS.get("ek-tok",null),blob=await (await fetch(d)).blob(),path=`${u.id}/avatar.jpg`;
-const r=await fetch(`${CFG.supabaseUrl}/storage/v1/object/avatars/${path}`,{method:"POST",headers:{apikey:CFG.supabaseKey,Authorization:"Bearer "+t,"x-upsert":"true","Content-Type":"image/jpeg"},body:blob});
-if(!r.ok){const j=await r.json().catch(()=>({}));throw new Error(j.message||"Gagal mengunggah foto")}
+const u=this.user,t=LS.get("ek-tok",null);
+if(!u||!u.id)throw new Error("Sesi pengguna tidak ditemukan");
+if(!t)throw new Error("Token login tidak ditemukan");
+const res=await fetch(d);
+const rawBlob=await res.blob();
+const type=rawBlob.type||"image/jpeg";
+const blob=new Blob([rawBlob],{type});
+const ext=type.includes("png")?"png":type.includes("webp")?"webp":"jpg";
+const path=`${u.id}/avatar.${ext}`;
+const r=await fetch(`${CFG.supabaseUrl}/storage/v1/object/avatars/${path}`,{
+  method:"POST",
+  headers:{
+    apikey:CFG.supabaseKey,
+    Authorization:"Bearer "+t,
+    "x-upsert":"true",
+    "Content-Type":type
+  },
+  body:blob
+});
+if(!r.ok){
+  const j=await r.json().catch(()=>({}));
+  console.error("Storage upload 400 detail:",j);
+  throw new Error(j.message||j.error||"Gagal mengunggah foto");
+}
 return `${CFG.supabaseUrl}/storage/v1/object/public/avatars/${path}?v=${Date.now()}`;
-},
-async board(){if(SB){try{return await api("/rest/v1/profiles?select=id,name,bio,avatar,color,title,xp,username,school,grade,avatar_url,banner&order=xp.desc&limit=500",{})}catch(e){return api("/rest/v1/profiles?select=id,name,bio,avatar,color,title,xp&order=xp.desc&limit=500",{})}}
-const P=LS.get("ek-prof",{});return Object.entries(LS.get("ek-users",{})).map(([e,u])=>{const p=P[e]||{};return{id:e,name:u.name,bio:p.bio,avatar:p.av,color:p.col,title:p.ti,xp:p.xp||0,username:p.un,school:p.sc,grade:p.gr,avatar_url:p.img,banner:p.bn}}).sort((a,b)=>b.xp-a.xp)},
-async score(sc){const u=this.user;if(!u)return;u.n++;u.best=Math.max(u.best,sc);u.p=u.p||{};const L0=lv(u.p.xp).L,g=gain(sc);u.p.xp=(u.p.xp||0)+g;const L1=lv(u.p.xp).L;u.p.last={g,up:L1>L0,L:L1};
-try{if(SB)await api("/auth/v1/user",{method:"PUT",body:JSON.stringify({data:{name:u.name,best:u.best,n:u.n,prof:u.p}})},LS.get("ek-tok",null));else{const U=LS.get("ek-users",{});if(U[u.email]){U[u.email].best=u.best;U[u.email].n=u.n;LS.set("ek-users",U)}}}catch(e){}if(SB)await Auth.saveRow();else persistP(u);renderRank()}};
+},k()}};
 
 /* ===== 4. Jendela masuk, daftar, dan profil ===== */
 const dlg=$("dlg"),form=$("af"),msg=$("am");
