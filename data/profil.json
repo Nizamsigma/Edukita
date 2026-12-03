@@ -20,5 +20,13 @@
     "#7f9bff",
     "#c084fc",
     "#fb923c"
+  ],
+  "banner": [
+    "linear-gradient(135deg,#2748e8,#7c3aed)",
+    "linear-gradient(135deg,#ff6b57,#ffd93d)",
+    "linear-gradient(135deg,#2bb88a,#7f9bff)",
+    "linear-gradient(135deg,#c084fc,#fb923c)",
+    "linear-gradient(135deg,#14213d,#2748e8)",
+    "repeating-linear-gradient(45deg,#ffd93d 0 12px,#fff3b0 12px 24px)"
   ]
 }

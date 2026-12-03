@@ -210,3 +210,13 @@ body.qz-open{overflow:hidden}
 @keyframes cf{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 @media (max-width:600px){.qo{grid-template-columns:1fr}.qq{padding:22px 16px}}
 @media (prefers-reduced-motion:reduce){.qz,.qz *{animation:none!important;transition:none!important}}
+
+/* ===== Profil: foto, banner, username ===== */
+.pcover{height:78px;border:2px solid var(--ink);border-radius:14px;margin-bottom:-30px}
+.pup{padding:0 12px;position:relative}
+.pup .bigav{border-width:3px}
+.pu{font-size:.85rem;font-weight:600;color:var(--muted)}
+.pmeta{margin:0 0 10px;font-size:.88rem}
+.phrow{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.phrow .bigav{flex:none}
+.rk .ra{background-size:cover;background-position:center}

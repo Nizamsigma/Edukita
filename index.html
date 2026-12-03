@@ -113,10 +113,15 @@
 <button type="button" class="lnk" data-v="lupa" data-m="masuk">Kembali ke halaman masuk</button>
 <div data-v="profil" class="pfb"><div id="pc"></div><div id="pi" hidden></div><button type="button" class="btn y" id="lo" style="margin-top:12px">Keluar</button></div>
 <div data-v="edit" hidden>
+<div class="phrow"><div class="bigav" id="eprev"></div><div><label class="btn sm y" for="eph" style="cursor:pointer">Pilih foto</label><input type="file" id="eph" accept="image/*" hidden><button type="button" class="lnk" id="erm" style="margin:8px 0 0;text-align:left">Hapus foto</button></div></div>
 <label class="fld">Nama<input id="en" maxlength="40"></label>
+<label class="fld">Username<input id="eun" maxlength="20" placeholder="huruf kecil, angka, garis bawah" autocapitalize="none" autocomplete="off"></label>
 <label class="fld">Bio singkat<input id="eb" maxlength="80" placeholder="Contoh: Suka matematika dan sepak bola"></label>
-<p class="fld" style="margin-bottom:6px">Avatar</p><div class="opg" id="eav"></div>
-<p class="fld" style="margin:12px 0 6px">Warna</p><div class="opg" id="ecl"></div>
+<label class="fld">Sekolah<input id="esc" maxlength="60" placeholder="Nama sekolahmu"></label>
+<label class="fld">Jenjang dan kelas<select id="egr"></select></label>
+<p class="fld" style="margin-bottom:6px">Avatar emoji</p><div class="opg" id="eav"></div>
+<p class="fld" style="margin:12px 0 6px">Warna avatar</p><div class="opg" id="ecl"></div>
+<p class="fld" style="margin:12px 0 6px">Banner profil</p><div class="opg" id="ebn"></div>
 <label class="fld" style="margin-top:12px">Title<select id="et"></select></label>
 <button type="button" class="btn" id="sv">Simpan profil</button>
 <button type="button" class="lnk" id="cx">Batal</button>
