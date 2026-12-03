@@ -1,12 +1,13 @@
 /* EduKita, dibuat oleh Kelompok 5:
    Muhammad Nizam Al Jabbar H/23, Dylan Favian Yardani/13, Sean Alexander Maulana Rizqi
    Data (mapel, materi, soal, title, profil, fitur) dibaca dari file .json di folder yang sama
-   Konfigurasi database ada di config.js */
+   Konfigurasi database ada di js/config.js */
 (async function(){
 let D,TP,B,TL,AV,CL;
 /* ===== 0. Memuat data JSON ===== */
 try{
-const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+const ok=r=>{if(!r.ok)throw new Error(r.url);return r.json()};
+const get=u=>fetch("data/"+u).then(ok);
 const [mp,mt,sl,tt,pf,ft]=await Promise.all(["mapel.json","materi.json","soal.json","title.json","profil.json","fitur.json"].map(get));
 D=Object.fromEntries(Object.entries(mp).map(([k,v])=>[k,v.map(o=>[o.nama,o.ikon,o.materi,o.warna,o.pilihan,o.kuis])]));
 TP=mt;
@@ -119,7 +120,7 @@ cats.firstChild.setAttribute("aria-pressed","true");
 gid("qgo").onclick=startQuiz;gid("qzx").onclick=closeQuiz;
 stat();
 
-/* ===== 3. Autentikasi dan database. Konfigurasi Supabase ada di config.js, skema tabel di schema.sql ===== */
+/* ===== 3. Autentikasi dan database. Konfigurasi Supabase ada di js/config.js, skema tabel di schema.sql ===== */
 const SB=!!(CFG.supabaseUrl&&CFG.supabaseKey);
 const $=id=>document.getElementById(id);
 const LS={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};

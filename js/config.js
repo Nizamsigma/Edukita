@@ -1,5 +1,5 @@
 /* Konfigurasi Supabase (database gratis).
-   Publishable key memang dibuat untuk dipakai di browser, selama RLS aktif (lihat database/schema.sql).
+   Publishable key memang dibuat untuk dipakai di browser, selama RLS aktif (lihat schema.sql).
    JANGAN PERNAH menaruh key berawalan sb_secret_ di file ini atau di GitHub. */
 const CFG={
   supabaseUrl:"https://hxoxnjuwjgialsebrofg.supabase.co",
