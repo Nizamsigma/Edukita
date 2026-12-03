@@ -30,6 +30,15 @@
 ---
 
 ## Tentang EduKita / About
+---
+
+## Tim Pengembang / Contributors
+
+Dikembangkan oleh **Kelompok 5** — **X PPLG 1 (SMKN 11 Semarang)**:
+
+* **Muhammad Nizam Al Jabbar Hidayatulloh** (`ZamzxKalcer` / `ZamzxReall`) — Lead Developer &amp; UI/UX
+* **Dylan Favian Yardani** — Anggota Tim / Kontributor
+* **Sean Alexander Maulana Rizqi** — Anggota Tim / Kontributor
 
 **Bahasa Indonesia:**
 **EduKita** adalah aplikasi web pembelajaran interaktif yang dirancang untuk siswa **SD, SMP, SMA, dan SMK** (khususnya jurusan **PPLG, DKV, dan Animasi**). Fokus utamanya adalah membantu siswa memahami konsep secara bertahap lewat materi terstruktur, kuis acak harian berwaktu, sistem progres level 1–100, serta papan peringkat kompetitif.
